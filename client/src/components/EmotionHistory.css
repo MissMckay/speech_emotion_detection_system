@@ -1,0 +1,143 @@
+.emotion-history {
+  background: white;
+  border-radius: 20px;
+  padding: 30px;
+  max-height: 600px;
+  display: flex;
+  flex-direction: column;
+}
+
+.emotion-history h2 {
+  color: #333;
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+  font-weight: 700;
+}
+
+.history-empty {
+  text-align: center;
+  padding: 60px 20px;
+  color: #999;
+}
+
+.history-empty p {
+  margin: 10px 0;
+  font-size: 1rem;
+}
+
+.empty-subtitle {
+  font-size: 0.9rem !important;
+  color: #bbb;
+}
+
+.history-list {
+  overflow-y: auto;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  padding-right: 10px;
+}
+
+.history-list::-webkit-scrollbar {
+  width: 8px;
+}
+
+.history-list::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 10px;
+}
+
+.history-list::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 10px;
+}
+
+.history-list::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+
+.history-item {
+  background: #f9f9f9;
+  border-radius: 12px;
+  padding: 15px;
+  border-left: 4px solid;
+  animation: slideIn 0.3s ease;
+  transition: transform 0.2s ease;
+}
+
+.history-item:hover {
+  transform: translateX(5px);
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateX(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.history-item-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.history-emoji {
+  font-size: 1.5rem;
+}
+
+.history-emotion {
+  flex: 1;
+  font-weight: 600;
+  font-size: 1.1rem;
+  color: #333;
+  text-transform: capitalize;
+}
+
+.history-confidence {
+  font-weight: 700;
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.history-item-footer {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.history-time {
+  font-size: 0.8rem;
+  color: #999;
+}
+
+.history-bar {
+  width: 100%;
+  height: 6px;
+  background-color: #e0e0e0;
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.history-bar-fill {
+  height: 100%;
+  border-radius: 3px;
+  transition: width 0.3s ease;
+}
+
+@media (max-width: 768px) {
+  .emotion-history {
+    max-height: 400px;
+  }
+  
+  .history-item-header {
+    flex-wrap: wrap;
+  }
+}
+
